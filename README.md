@@ -1,39 +1,17 @@
-# lattice-workbench
+# Lattice Workbench
 
-An experimental lattice research workspace described publicly as combining interactive quantum and formal-methods exploration.
+Lattice Workbench connects quantum-state visualization, correlator and fidelity views, certificate presentation and formal-methods exploration in one interactive research workspace. Its interface lets researchers move between lattice-centric views and documentation-oriented representations.
 
-## Status and scope
+## Explore the workspace
 
-The reviewed root structure establishes an application scaffold and retained artifacts, not the validity of any physical model or proof.
+- `src/components/qubit-lattice.tsx`, `correlators.tsx` and `fidelity-chart.tsx`: lattice and correlation/fidelity views
+- `src/components/certificate-panel.tsx`, `event-log.tsx` and `control-panel.tsx`: evidence-oriented presentation and controls
+- `src/routes/decoder.tsx`, `zx.tsx`, `explore.tsx` and `ledger.tsx`: specialized exploration routes
 
-Reviewed source baseline: [`7368872d6ec0`](https://github.com/aixaria0/lattice-workbench/tree/7368872d6ec00edbc85aef849c49864bb74ed77c). This records the source state before this documentation change.
+The client lives in `src/`; companion server components are in `server/`, database migrations in `migrations/`, and application assets in `public/`. The Vite and TypeScript setup is recorded in `vite.config.ts` and `tsconfig.json`, with dependencies locked in `package-lock.json`.
 
-## Repository structure
+## Development and verification
 
-| Path | Role |
-| --- | --- |
-| `src/` | Client application source tree |
-| `server/` | Server component source tree |
-| `migrations/` | Database migration files |
-| `public/` | Public-facing application assets |
-| `scripts/` | Project-maintenance scripts |
-| `package.json`, `package-lock.json` | Package definition and locked dependency graph |
-| `vite.config.ts`, `tsconfig.json` | Application build and TypeScript configuration |
+The package defines development, build, type-check, test, and lint scripts. See the exact [source revision](https://github.com/aixaria0/lattice-workbench/tree/a3d2c81d0dee7a0cba0fbe89728b6a9a30ad66f5) for the script definitions and dependencies.
 
-The root also contains retained project material under `artifacts/`, `attachments/`, `screenshots/`. Those contents were not evaluated for this overview.
-
-## Package-defined script inventory
-
-The reviewed package declares these script identifiers: `dev`, `build`, `db:migrate`, `build:dev`, `preview`, `preview:restart`, `preview:stop`, `typecheck`, `check:auth`, `test`, `lint`, `format`.
-
-These are existing package metadata, not a runbook or a report of successful execution.
-
-## Verification and limitations
-
-- No GitHub check rollup was present for the reviewed default-branch commit; this is not recorded as a passing verification result.
-- No build, test, application execution, deployment, or scientific validation was performed for this documentation overview.
-- No product, production, or security readiness claim is made by this overview.
-
-## License
-
-No license file was identified in the reviewed repository root. Consult the repository's applicable licensing terms before reuse or redistribution.
+Current status: exploratory application source; the reviewed revision's runtime behavior and research quantities have not been independently verified. Validation of the underlying physical and formal models remains a distinct task.
